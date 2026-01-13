@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "har-reader": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/CypherpunkSamurai/har-reader.git",
+        "har-reader",
+        "--stdio"
+      ]
+    }
+  }
+}
